@@ -8,7 +8,7 @@ permalink: nl/blog_2026_04_15_de-5-soorten-fire-welke-past-bij-jou.html
 asset_prefix: "../"
 description: "Standard, Coast, Lean, Fat en Barista FIRE: ontdek welke vorm van financiële onafhankelijkheid bij jouw levensstijl past"
 alternate_lang: en
-alternate_url: ../blog_2026_04_15_the-5-types-of-fire-which-fits-you.html
+alternate_url: blog_2026_04_15_the-5-types-of-fire-which-fits-you.html
 ---
 
 De FIRE-beweging is niet monolithisch. Waar de eerste blog uitlegde wat FIRE is en hoe de basiswiskunde werkt, gaan we nu dieper in op de verschillende vormen die financiële onafhankelijkheid kan aannemen. Niet iedereen die FIRE nastreeft, wil hetzelfde. Sommigen kiezen voor een minimalistisch leven, anderen voor luxe. Sommigen stoppen helemaal met werken, anderen nemen een stap terug.
