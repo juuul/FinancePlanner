@@ -66,4 +66,4 @@ agent: privacy-scan (Haiku), daarna hoofdsessie
 | F5 | Privacy-reminder bij `git commit` | Een hook kan de agent niet starten; alleen herinneren of een simpele patroonscan op `+`-regels (e-mail, token). | Eerst F1 beslissen; scan als aparte kleine hook. | Sonnet |
 | F6 | `claude.yml` (GitHub Action) | Draait Claude op de server. Geen onderdeel van dit werk. | Niet aanraken. | — |
 | F7 | Sitemap en hreflang controleren | Nodig bij nieuwe pagina's. | Skill `nieuwe-pagina` met stappen uit `CLAUDE.md`; eigen sessie. | Sonnet |
-| F8 | Bestaande fout in een NL-blogpost | `_posts/2026-04-15-de-5-soorten-fire-welke-past-bij-jou.md` heeft `alternate_url` met een voorloop-`../`. De layout plakt `asset_prefix` er zelf voor; de hreflang wordt daardoor onjuist. | Aparte kleine fix op een eigen branch; geen onderdeel van dit werk (live inhoud). | Haiku |
+| F8 | NL-blogpost met `../` in `alternate_url` | Hersteld: `_posts/2026-04-15-de-5-soorten-fire-welke-past-bij-jou.md` gebruikt nu hetzelfde patroon als de andere NL-post (zonder `../`; de layout plakt `asset_prefix` er zelf voor). | Opgelost; `blog-check` bewaakt dit voortaan. | — |
