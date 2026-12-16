@@ -15,6 +15,7 @@ De site promoot de app en heeft een tweetalige blog (Engels + Nederlands).
 - Gebruik duidelijke commitberichten.
 - Test lokaal vóór je pusht (zie de checklist hieronder).
 - Gebruik overal relatieve URL's (`{{ page.asset_prefix }}`), anders werkt de preview niet.
+- `.claude/` bevat een hook die `Gemfile` uit een commit houdt en de agent `blog-check` voor het toetsen van blogposts.
 
 | Omgeving | URL |
 |---|---|
