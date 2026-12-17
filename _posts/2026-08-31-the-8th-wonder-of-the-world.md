@@ -148,7 +148,7 @@ Whoever doesn't understand the 8th wonder pays it. The lottery and inflation che
 
 **The big misconception.** Wealth tax is widely seen as "a tax for the rich". But in practice it hits people with discipline hardest: people who consistently contributed €100 per month for decades and built wealth as a result. You literally pay a premium on your own discipline. The rich optimize through corporations, funds and abroad. The saving employee pays.
 
-![PLACEHOLDER: Chart 4, impact of taxes. €100/month, 47 years: gross 10.5% (~€1.31 mln) vs. net ~9% (~€788,000)]({{ page.asset_prefix }}assets/images/blog/belastingimpact.png)
+![Chart: two growth curves over 47 years on €100 per month — gross 10.5% (yellow) to €1,305,226, net ±9% (purple, dashed) to €788,000.]({{ page.asset_prefix }}assets/images/blog/belastingimpact.png)
 
 *Figure 4: The impact of the Belastingdienst: 10.5% gross versus about 9% net over 47 years.*
 

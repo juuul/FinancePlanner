@@ -148,7 +148,7 @@ Wie het 8ste wereldwonder niet begrijpt, betaalt het. De loterij en de inflatie 
 
 **De grote misvatting.** Vermogenbelasting wordt breed gezien als "een belasting voor de rijken". Maar in de praktijk treft ze juist de mensen met discipline het hardst: mensen die decennialang consequent €100 per maand inlegden en daardoor een vermogen opbouwden. Je betaalt letterlijk een premie op je eigen discipline. De rijken optimaliseren via vennootschappen, fondsen en buitenland. De bespaarde werknemer betaalt.
 
-![PLACEHOLDER: Grafiek 4, impact van belasting. €100/maand, 47 jaar: bruto 10,5% (~€1,31 mln) vs. netto ~9% (~€788.000)]({{ page.asset_prefix }}assets/images/blog/belastingimpact.png)
+![Grafiek: twee groeilijnen over 47 jaar bij €100 per maand inleg — bruto 10,5% (geel) naar €1.305.226, netto ±9% (paars, gestippeld) naar €788.000.]({{ page.asset_prefix }}assets/images/blog/belastingimpact.png)
 
 *Figuur 4: De impact van de Belastingdienst: 10,5% bruto versus circa 9% netto over 47 jaar.*
 
