@@ -131,7 +131,7 @@ Twee vervelende bijeffecten bovenop:
 
 Het alternatief: dezelfde €18,50 per maand in een ETF leggen, 47 jaar lang → **circa €241.000**. Voor hetzelfde bedrag dat je betaalt, 69× de verwachte opbrengst.
 
-![PLACEHOLDER: Grafiek 3, Postcode Loterij vs. ETF. Dezelfde €18,50/maand, 47 jaar: verwachte opbrengst PL (~€3.500) vs. opgebouwd vermogen in ETF (~€241.000)]({{ page.asset_prefix }}assets/images/blog/postcodeloterijvsetf.png)
+![De vermogensgrafiek in de Finance Planner-app: de curve van het opgebouwde vermogen stijgt hockey-stick-vormig en kruist de oranje lijn; dat kruispunt is het eindbedrag.]({{ page.asset_prefix }}assets/images/blog/postcodeloterijvsetf.png)
 
 *Figuur 3: Postcode Loterij versus ETF: dezelfde €18,50 per maand, 47 jaar.*
 

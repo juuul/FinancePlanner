@@ -131,7 +131,7 @@ Two annoying side effects on top:
 
 The alternative: put the same €18.50 per month in an ETF, for 47 years → **about €241,000**. For the same amount you pay, 69× the expected return.
 
-![PLACEHOLDER: Chart 3, Postcode Loterij vs. ETF. The same €18.50/month, 47 years: expected return PL (~€3,500) vs. wealth built in an ETF (~€241,000)]({{ page.asset_prefix }}assets/images/blog/postcodeloterijvsetf.png)
+![The wealth chart in the Finance Planner app: the accumulated-wealth curve rises hockey-stick style and crosses the orange line; that intersection is the final amount.]({{ page.asset_prefix }}assets/images/blog/postcodeloterijvsetf.png)
 
 *Figure 3: Postcode Loterij versus ETF: the same €18.50 per month, 47 years.*
 
